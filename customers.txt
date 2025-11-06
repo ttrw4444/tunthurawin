@@ -1,0 +1,2 @@
+{'id': 1, 'name': 'DAVID', 'email': 'DAVID@GMAIL.COM', 'phone': '7777', 'password': '7777'}
+{'id': 2, 'name': 'DAVID', 'email': ' DAVID@GMAIL.COM', 'phone': '7777', 'password': '7777'}

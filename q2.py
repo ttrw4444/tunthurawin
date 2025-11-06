@@ -1,0 +1,5 @@
+file = open("python.txt", "w")
+file.write("Python is a powerful programming language.\n")
+file.write("It is easy to learn and widely used.\n")
+file.write("It supports object-oriented, functional, and procedural programming.\n")
+file.close()

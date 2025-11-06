@@ -1,0 +1,5 @@
+{'id': 1, 'title': 'The Flash', 'genre': 'Action', 'duration': '120 min', 'showing': True}
+{'id': 2, 'title': 'Barbie', 'genre': 'Comedy', 'duration': '115 min', 'showing': True}
+{'id': 3, 'title': 'Avatar 2', 'genre': 'Adventure', 'duration': '180 min', 'showing': True}
+{'id': 4, 'title': 'Oppenheimer', 'genre': 'Drama', 'duration': '170 min', 'showing': True}
+{'id': 5, 'title': 'Frozen 3', 'genre': 'Animation', 'duration': '110 min', 'showing': False}
